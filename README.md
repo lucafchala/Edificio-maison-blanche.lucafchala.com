@@ -2,7 +2,7 @@
 
 Página de apresentação do Edifício Maison Blanche (Alameda Itu, Jardins, São Paulo): o prédio, as áreas comuns, a infraestrutura, a localização e o contato.
 
-O destino previsto é `maison-blanche.lucafchala.com`, que **ainda não tem DNS** (o site não está publicado).
+O Cloudflare Pages já publica cada push (projeto `edificio-maison-blanche-lucafchala-com`, com prévia por branch em `*.pages.dev`). O domínio previsto, `maison-blanche.lucafchala.com`, **ainda não tem DNS**.
 
 ## Como é feito
 
@@ -25,4 +25,4 @@ Abra o `index.html` no navegador, ou sirva a pasta com qualquer servidor estáti
 
 ## Para publicar
 
-Falta tudo do lado da hospedagem: um projeto no Cloudflare Pages (ou Worker com assets) apontando para este repositório, o registro DNS de `maison-blanche.lucafchala.com` e um `_headers` com a mesma CSP dos outros sites do ecossistema.
+O projeto do Cloudflare Pages já existe. Faltam o domínio personalizado `maison-blanche.lucafchala.com` no projeto (o que cria o DNS) e um `_headers` com a mesma CSP dos outros sites do ecossistema.
