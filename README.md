@@ -16,7 +16,7 @@ Um site estático de uma página só, sem framework, sem build e sem JavaScript:
 └── img/           # fotos da fachada e das áreas comuns (as da galeria usam loading="lazy")
 ```
 
-- **Fontes:** Cormorant Garamond (títulos) e Inter (texto), hoje carregadas do Google Fonts. O resto do ecossistema lucafchala.com serve as fontes de `/fonts/` (ver o portal_radio, por exemplo); trazer para cá tiraria a chamada ao Google.
+- **Fontes:** Cormorant Garamond (títulos) e Inter (texto), servidas de `fonts/`, no próprio site. Só o mapa da "Localização" fala com o Google, e só ao chegar perto dele.
 - **Mapa:** a seção "Localização" tem um mapa do Google embutido (`iframe`, carrega só ao chegar perto) e um link que abre o Google Maps numa aba nova.
 
 ## Rodar localmente
