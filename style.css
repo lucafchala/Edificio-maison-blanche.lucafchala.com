@@ -448,3 +448,8 @@ body {
   .galeria-item img { transition: none; }
   .galeria-item:hover img { transform: none; }
 }
+
+/* 404.html */
+.nao-achou { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; text-align: center; }
+.nao-achou h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.2rem, 7vw, 3.6rem); line-height: 1.1; }
+.nao-achou a { color: var(--gold); }
