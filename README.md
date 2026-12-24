@@ -11,6 +11,7 @@ Um site estático de uma página só, sem framework, sem build e sem JavaScript:
 ```
 .
 ├── index.html     # a página inteira (pt-BR): topo com a fachada, sobre, áreas comuns, infraestrutura, localização, contato
+├── 404.html       # endereço errado: sem ela, o Cloudflare Pages mostra a página inicial
 ├── style.css      # estilos; cores e fontes nas variáveis de :root (--cream, --gold, --serif, --sans…)
 ├── favicon.svg
 └── img/           # fotos da fachada e das áreas comuns (as da galeria usam loading="lazy")
